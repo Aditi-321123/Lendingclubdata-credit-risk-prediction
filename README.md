@@ -24,7 +24,9 @@ The notebook preserves the full original workflow:
 
 ## Dataset
 
-The raw dataset is not included. Save it as:
+This project uses the Lending Club loan dataset from Kaggle.
+
+The raw dataset is not included in this repository because of its size.
 
 ```text
 data/loan.csv
